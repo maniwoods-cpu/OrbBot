@@ -1,0 +1,3 @@
+pyTelegramBotAPI
+alpaca-py
+tzdata
